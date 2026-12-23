@@ -25,7 +25,7 @@ static void add_sample(Stats *s, long value)
 
 static double mean(const Stats *s)
 {
-    return (double)(s->sum / s->count);
+    return (double)s->sum / (double)s->count;
 }
 
 int main(int argc, char *argv[])
